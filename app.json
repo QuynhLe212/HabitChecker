@@ -11,8 +11,33 @@
       {
         "origin": "https://n"
       }
-    ]
+    ],
+    "expo-sqlite"
   ],
   "name": "HabitChecker",
-  "slug": "HabitChecker"
+  "slug": "HabitChecker",
+  "extra": {
+    "router": {
+      "origin": "https://n"
+    },
+    "eas": {
+      "projectId": "1f4a7079-7b53-49e0-8882-22cdf982d4f3"
+    }
+  },
+  "expo": {
+    "android": {
+      "package": "com.junn212.HabitChecker"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "59a1b48d-f11a-4d2c-b1c3-21217677c5c2"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.junn212.HabitChecker",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    }
+  }
 }
